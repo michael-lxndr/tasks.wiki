@@ -111,3 +111,4 @@ git push
 
 
 22.  Verificar que el repositorio en su cuenta de github esté actualizado.
+![image](https://github.com/user-attachments/assets/c143ca33-807d-4796-ade5-5fd3dc666290)
