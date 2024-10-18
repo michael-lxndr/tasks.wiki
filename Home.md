@@ -7,14 +7,12 @@
 
 
 3.    En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
-
-Ejemplo básico de Java
-Versionado a través de Git
-Manejado desde GitHub
-Recuerde usar la sentencia
-
-System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
-
+   Ejemplo básico de Java
+   Versionado a través de Git
+   Manejado desde GitHub
+   Recuerde usar la sentencia
+   System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado 
+   desde GitHub");
 ![image](https://github.com/user-attachments/assets/47891cfe-fa22-4e06-8fb7-1268b0fab455)
 
 
@@ -48,27 +46,32 @@ Es posible que deba usar el proceso de autenticación con el token (creado previ
 
 
 10.   Modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
-
 Ejemplo de Java
 Manejado desde GitHub
 Versionado a través de Git
 Creado por <ubicar su usuario de github>
+![image](https://github.com/user-attachments/assets/fff23ae6-0ba3-4b3c-a861-1972c728cddf)
+
 
 11.Ejecutar el comando
-
 git add .
-
 En esta circunstacia el comando git add sería opcional; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
+![image](https://github.com/user-attachments/assets/e8038039-376d-43a6-938a-a97a5263f0fc)
+
 
 12.Ejecutar el comando
-
 git commit -a -m "segundo commit"
+![image](https://github.com/user-attachments/assets/ce00455c-fc78-4308-bb7c-608dcd955127)
+
 
 13.  Ejecutar el comando
-
 git push
+![image](https://github.com/user-attachments/assets/3c0bace9-e2e5-4b58-a9e1-e0248f04e6cf)
+
 
 14.  Verificar que el repositorio en su cuenta de github esté actualizado.
+![image](https://github.com/user-attachments/assets/b8be06a4-28e8-4825-952a-43cc9b76599d)
+
 
 15.  Crear un proyecto con el IDE de programación Netbeans, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 
